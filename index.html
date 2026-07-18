@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Settings Form</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<main class="container">
+    <form id="settingsForm" novalidate>
+        <h1>Settings</h1>
+
+        <div class="form-group">
+            <label for="name">Name</label>
+            <input
+                type="text"
+                id="name"
+                name="name"
+                minlength="2"
+                required
+            >
+            <small class="error" id="nameError"></small>
+        </div>
+
+        <div class="form-group">
+            <label for="email">Email</label>
+            <input
+                type="text"
+                id="email"
+                name="email"
+                required
+            >
+            <small class="error" id="emailError"></small>
+        </div>
+
+        <div class="form-group">
+            <label for="age">Age (Optional)</label>
+            <input
+                type="number"
+                id="age"
+                name="age"
+                min="13"
+                max="120"
+            >
+            <small class="error" id="ageError"></small>
+        </div>
+
+        <div class="form-group">
+            <label for="password">Password</label>
+            <input
+                type="password"
+                id="password"
+                name="password"
+                required
+            >
+            <small class="error" id="passwordError"></small>
+        </div>
+
+        <button type="submit" id="submitBtn" disabled>
+            Save Settings
+        </button>
+
+        <p id="successMessage" class="success"></p>
+    </form>
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>
